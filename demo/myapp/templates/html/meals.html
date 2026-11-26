@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'CSS/meals_style.css' %}">
+    <title>Meals</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="{% url 'home' %}">Home</a></li>
+                <li><a href="{% url 'chatbot' %}">Chatbot</a></li>
+                <li><a href="{% url 'universities' %}">Universities</a></li>
+                <li><a href="{% url 'galerie' %}">Gallery</a></li>
+                <li><a href="{% url 'meals' %}">Meals</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Meal Search</h1>
+
+        <form id="searchForm">
+            <input id="queryInput" type="text" placeholder="Search meals...">
+            <button id="searchBtn" type="submit">Search</button>
+        </form>
+
+        <p id="status" aria-live="polite"></p>
+
+        <div id="results"></div>
+    </main>
+
+    <footer>Meal Search</footer>
+
+    <script src="{% static 'JS/meals.js' %}"></script>
+</body>
+</html>
